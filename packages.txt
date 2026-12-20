@@ -1,0 +1,2 @@
+# AUR packages to monitor, one per line.
+# Blank lines and lines beginning with '#' are ignored.
