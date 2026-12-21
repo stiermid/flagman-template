@@ -1,2 +1,2 @@
-# AUR packages to exclude from monitoring, one per line.
+# AUR packages to exclude from monitoring (owned and additional), one per line.
 # Blank lines and lines beginning with '#' are ignored.
